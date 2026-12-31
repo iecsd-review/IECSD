@@ -1,0 +1,31 @@
+{
+ "cartoons": 412,
+ "per_class": {
+  "Positive": 123,
+  "Negative": 171,
+  "Neutral": 118
+ },
+ "cartoonists": 43,
+ "newspapers": 30,
+ "dates": "2010-12-31 to 2026-09-01",
+ "language_text_in_image": {
+  "English": 317,
+  "no text": 68,
+  "English + Hindi/Marathi (Devanagari)": 19,
+  "English + Hindi words (Latin letters)": 3,
+  "Hindi/Marathi (Devanagari)": 2,
+  "English + Kannada": 1,
+  "Bengali": 1,
+  "Kannada": 1
+ },
+ "language_caption": {
+  "English": 385,
+  "no text": 19,
+  "English + Hindi/Marathi (Devanagari)": 6,
+  "English + Hindi words (Latin letters)": 2
+ },
+ "irony_columns": [
+  "Irony (Your Final)",
+  "Irony type"
+ ]
+}
