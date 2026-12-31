@@ -1,0 +1,7 @@
+file,image_id,label,cartoonist,newspaper,publication_date
+UNNY_20211022_284.jpg,UNNY_20211022_284,Positive,E. P. Unny,The Indian Express,2021-10-22
+JACKARTOONS_20181114_297.jpg,JACKARTOONS_20181114_297,Positive,Jackartoons,India Aware,2018-11-14
+HINDU_20210604_062.jpg,HINDU_20210604_062,Negative,Satwik Gade,The Hindu,2021-06-04
+BHATT_20210102_338.jpg,BHATT_20210102_338,Negative,Kirtish Bhatt,BBC Hindi,2021-01-02
+BHATT_20220621_328.jpg,BHATT_20220621_328,Neutral,Kirtish Bhatt,BBC Hindi,2022-06-21
+PONNAPPA_20221125_327.jpg,PONNAPPA_20221125_327,Neutral,Nala Ponnappa,X,2022-11-25
