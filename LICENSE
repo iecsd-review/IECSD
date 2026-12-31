@@ -1,0 +1,19 @@
+IECSD and ECO-CartNet: review licence
+
+Copyright (c) 2026 the authors of "ECO-CartNet: A Physics-Inspired Model for Sentiment Analysis of Indian Editorial
+Cartoons with Benchmarking of Multimodal Large and Reasoning Language Models". All rights reserved.
+
+This repository (the annotations, the re-annotations, the rulebook, the sample images and the code) is made available
+only so that the paper can be peer reviewed. Until the paper is published, you may view and read its contents for that
+purpose. You may not, without written permission of the authors:
+
+  1. copy, redistribute, mirror or publish any part of it;
+  2. use the annotations, the samples or the code to train, fine-tune or evaluate any model;
+  3. use any part of it in any other work or product.
+
+The cartoons, including the sample images and the transcribed text, are the property of their cartoonists and
+publishers. They are shown here in reduced, watermarked form for review only, and no rights in them are granted.
+
+After publication the dataset and code will be released under an open licence, which will replace this one.
+
+THE CONTENTS ARE PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
